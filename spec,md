@@ -1,0 +1,11 @@
+The goal of this project is to build a full system that works as a visualizer to Claude artifacts, Claude code. 
+
+This includes everything under the.cloud folder in any directory. It should be in the form of an npm package that can be triggered in any project, any directory. It opens a dynamic visualizer in the form of a local server, showing the directory of Claude with all the context agents, skills,... and so on, combined by the root directory, the ones from the home directory. Each visual segregation is very user-friendly, responsive, modern UI with high front-end skills. 
+
+First, research everything! Explore Claude code structures online with parallel agents and explore your skills. 
+
+Come up with a concrete plan with full technical specifications and vision, and what tasks can be dispatched to a team of agents. 
+
+Use an Agents team to implement everything with a Sprint Manager. Parallelize the work between the agents to come up with a complete, full solution. 
+
+Test and validate your work with all the possible ways and report back to me when everything is done and validated. 
