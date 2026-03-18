@@ -1,0 +1,1 @@
+The global search is not working. Please fix it and validate your fix in the browser.
